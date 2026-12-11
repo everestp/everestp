@@ -167,23 +167,6 @@ Go identity infrastructure providing a unified handle across connected applicati
 
 <tr>
 
-<td width="50%" valign="top">
-
-### 🌬️ [Breezonetwork.xyz](https://breezonetwork.xyz)
-**Air-quality monitoring network · Founding Engineer**
-
-Real-time IoT backend ingesting telemetry from distributed ESP32 sensor nodes.
-
-- Built the Node.js backend for real-time ESP32 air-quality telemetry ingestion.
-- Implemented low-latency Socket.IO streaming for sub-second sensor updates.
-- Secured device communication using NaCl cryptography and replay protection.
-- Developed Solana Anchor programs for node registration, SPL rewards and access control.
-
-`Node.js` `TypeScript` `MongoDB` `Socket.IO` `ESP32` `Solana` `Anchor`
-
-[![Live](https://img.shields.io/badge/Live-breezonetwork.xyz-22c55e?style=flat-square)](https://breezonetwork.xyz)
-
-</td>
 
 <td width="50%" valign="top">
 
